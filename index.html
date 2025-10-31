@@ -1,0 +1,183 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Pagina FEC</title>
+    <link rel="stylesheet" href="main.css">
+
+    <link href="Imagenes/favicon.ico" rel="icon" type="image/x-icon"> <!--favicon-->
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Orbitron:wght@400..900&display=swap" rel="stylesheet">
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Press+Start+2P&display=swap" rel="stylesheet">
+
+    <script type="module">
+        import { bubbleCursor } from "https://unpkg.com/cursor-effects@latest/dist/esm.js";
+
+        new bubbleCursor();
+    </script>
+</head>
+<body>
+    <header>
+        <img src="Imagenes/logo.png" id="logo" alt="logo" title="logo">
+
+        <p>4to Informática || DDW y FEC || Baldesari - Kutianski - Rebora</p>
+    </header>
+    <main>
+        <div id="contenido"> <!--Separo el resto de la musica asi lo puedo adaptar con flex eventualmente (ni loco uso @media)-->
+            <div id="iconos">
+                <button class="icono" onclick="abrir2()" title="Seccion de Cultura"> <!--Div para contener la imagen + texto debajo-->
+                    <img src="Imagenes/Entire Network.png" alt="Seccion de Cultura">
+                    Cultura
+                </button>
+
+                <button class="icono" onclick="abrir3()" title="Seccion de Economia">
+                    <img src="Imagenes/Performance.png" alt="Seccion de Economia">
+                    Economia
+                </button>
+
+                <button class="icono" onclick="abrir4()" title="Seccion de Politica">
+                    <img src="Imagenes/User Accounts.png" alt="Seccion de Politica">
+                    Politica
+                </button>
+
+                <button class="icono" onclick="abrir5()" title="Seccion de Tecnologia">
+                    <img src="Imagenes/Incoming Connections.png" alt="Seccion de Tecnologia">
+                    Tecnologia
+                </button>
+
+                <button class="icono" onclick="abrir1()" title="Seccion de Informacion">
+                    <img src="Imagenes/Information.png" alt="Seccion de Informacion">
+                    Informacion
+                </button>
+            </div>
+            <div id="draggable1" class="dropdown" title="arrastrame!"> <!--Div para contener todo de la pestaña abierta (que se puede mover)-->
+                <div class="Pagina">
+                    <div class="top-pag"> <!--Parte transparente-->
+                        <button onclick="cerrar1()">
+                            <img src="Imagenes/Critical.png" alt="cerrar" style="height: 1rem; width: 1rem; margin: auto;">
+                        </button>
+                    </div>
+                    <div id="info-pag"> <!--Resto-->
+                        <h3>Informacion</h3>
+                        <hr>
+                        <p> Entre 1998 y 2002, Argentina atravesó una profunda crisis política, económica y social.
+                            Este período comenzó con la presidencia de Fernando de la Rúa, que heredó una economía debilitada por el modelo neoliberal de los 90.
+                            Su renuncia en 2001 marcó el colapso de la convertibilidad y una etapa de inestabilidad institucional con varios presidentes en pocos días.
+                            En lo social, hubo pobreza, desempleo y protestas masivas. La cultura y los medios reflejaron este clima de crisis y descontento.</p>
+                    </div>
+                </div>
+            </div>
+
+            <div id="draggable2" class="dropdown" title="arrastrame!">
+                <div class="Pagina">
+                    <div class="top-pag"> <!--Parte transparente-->
+                        <button onclick="cerrar2()">
+                            <img src="Imagenes/Critical.png" alt="cerrar" style="height: 1rem; width: 1rem; margin: auto;">
+                        </button>
+                    </div>
+                    <div id="info-pag2"> <!--Resto-->
+                        <h3>Cultura</h3>
+                        <hr>
+                        <p> La crisis dio origen a nuevas expresiones culturales. Surgieron la cumbia villera y canciones de protesta como “Se viene” o “Argentina 2002”.
+                            Aparecieron los cartoneros y los clubes de trueque, símbolos de la crisis y de la solidaridad social.
+                            En televisión, programas como “Gasoleros” mostraban a la clase media empobrecida.
+                            El término “pizza con champagne” simbolizaba los excesos de los 90 frente a la pobreza del 2001.
+                            La cultura popular se volvió una herramienta de denuncia y unión entre los argentinos.</p>
+                    </div>
+                </div>
+            </div>
+
+            <div id="draggable3" class="dropdown" title="arrastrame!"> <!--Div para contener todo de la pestaña abierta (que se puede mover)-->
+                <div class="Pagina">
+                    <div class="top-pag"> <!--Parte transparente-->
+                        <button onclick="cerrar3()">
+                            <img src="Imagenes/Critical.png" alt="cerrar" style="height: 1rem; width: 1rem; margin: auto;">
+                        </button>
+                    </div>
+                    <div id="info-pag3"> <!--Resto-->
+                        <h3>Economia</h3>
+                        <hr>
+                        <p> Durante este período Argentina atravesó una de las crisis más graves de su historia moderna El país venía de un modelo neoliberal iniciado en los años noventa con privatizaciones endeudamiento y una fuerte dependencia del dólar La convertibilidad que mantenía el peso igual al dólar fue al principio un alivio frente a la inflación pero con el tiempo se volvió insostenible
+                            Entre 1999 y 2002 la economía se desplomó El desempleo aumentó de manera alarmante y muchas familias quedaron sin ingresos estables La pobreza alcanzó niveles récord afectando tanto a trabajadores como a la clase media La devaluación del peso y la inflación provocaron una gran pérdida del poder adquisitivo Mientras tanto el “corralito” bancario impidió que la gente pudiera retirar su dinero generando una fuerte desconfianza y protestas en todo el país
+                            La crisis también cambió los hábitos de consumo Las personas comenzaron a priorizar alimentos y productos esenciales dejando de lado artículos de lujo o tecnología Muchas familias compraban marcas más baratas o acudían a ferias y comercios de segunda mano Los productos importados se volvieron casi inaccesibles y surgió la llamada inflación oculta cuando los envases se achicaban sin bajar los precios En los sectores más afectados aparecieron los clubes de trueque donde las personas intercambiaban bienes y servicios usando monedas sociales
+                            La economía de esos años marcó un cambio profundo en la sociedad pasando de la euforia de los noventa a la desesperanza del 2001 y dejando una gran desconfianza hacia los bancos los políticos y las grandes empresas</p>
+                    </div>
+                </div>
+            </div>
+
+            <div id="draggable4" class="dropdown" title="arrastrame!"> <!--Div para contener todo de la pestaña abierta (que se puede mover)-->
+                <div class="Pagina">
+                    <div class="top-pag"> <!--Parte transparente-->
+                        <button onclick="cerrar4()">
+                            <img src="Imagenes/Critical.png" alt="cerrar" style="height: 1rem; width: 1rem; margin: auto;">
+                        </button>
+                    </div>
+                    <div id="info-pag4"> <!--Resto-->
+                        <h3>Politica</h3>
+                        <hr>
+                        <p> El gobierno de Fernando de la Rúa (1999–2001) buscó mantener la convertibilidad con ajustes económicos, pero el desempleo y la pobreza crecieron.
+                            La renuncia del vicepresidente Álvarez y luego de la Rúa en 2001 generó un vacío de poder.
+                            Hubo protestas masivas con el lema “Que se vayan todos”.
+                            Entre 2001 y 2002 hubo varios presidentes hasta la asunción de Eduardo Duhalde, quien declaró el fin de la convertibilidad y buscó estabilizar el país.
+                            La crisis reveló una fuerte fragilidad institucional y desconfianza hacia la clase política.</p>
+                    </div>
+                </div>
+            </div>
+
+            <div id="draggable5" class="dropdown" title="arrastrame!"> <!--Div para contener todo de la pestaña abierta (que se puede mover)-->
+                <div class="Pagina">
+                    <div class="top-pag"> <!--Parte transparente-->
+                        <button onclick="cerrar5()">
+                            <img src="Imagenes/Critical.png" alt="cerrar" style="height: 1rem; width: 1rem; margin: auto;">
+                        </button>
+                    </div>
+                    <div id="info-pag5"> <!--Resto-->
+                        <h3>Tecnologia</h3>
+                        <hr>
+                        <p> La tecnología en Argentina durante esta época era muy distinta a la actual El acceso a internet y a los dispositivos electrónicos era limitado y costoso por lo que solo una parte pequeña de la población podía usarlos
+                            El Wi Fi casi no existía en los hogares y el internet por cable era caro y lento La mayoría de las personas se conectaba por Dial up una conexión que usaba la línea telefónica lo que hacía imposible hablar por teléfono mientras se navegaba Las computadoras eran grandes y de escritorio las portátiles solo se usaban en empresas o instituciones tecnológicas Los sistemas más comunes eran MS DOS y las primeras versiones de Windows donde el usuario debía escribir comandos en pantalla En esa época también empezaban a popularizarse los videojuegos en computadora aunque de manera muy básica
+                            En cuanto a la comunicación los celulares eran analógicos con pantallas pequeñas y sin colores servían únicamente para llamadas A partir del 2000 comenzaron a usarse los mensajes de texto o SMS pero había que pagar por cada mensaje lo que llevó a crear abreviaciones y un lenguaje propio entre los jóvenes Todavía se usaban los pagers en empresas hospitales y servicios de emergencia para enviar mensajes cortos El correo electrónico recién empezaba a utilizarse en el ámbito laboral y los primeros chats como ICQ y AOL marcaron el inicio de la comunicación instantánea entre computadoras
+                            Para ver películas la gente iba a los videoclubs y alquilaba cintas VHS o DVDs La televisión y la radio eran los principales medios de información y entretenimiento y aunque Argentina tenía un desfase tecnológico con Estados Unidos y Europa en ese momento la diferencia no era tan evidente</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+        <div id="musica">
+            <img id="cancion-portada" src="Imagenes/test_icono.jpg" title="cancion portada" alt="portada cancion">
+            <section>
+                <div id="display">
+                    <p id="nombre-cancion">--Cancion 1--</p>
+                </div>
+                <div>
+                    <button class="mover" id="anterior" onclick="cancionPrevia()">
+                        <img src="Imagenes/atras.png">
+                    </button>
+
+                    <Button id="Play" onclick="playAudio()">
+                        <img src="Imagenes/play.png">
+                    </Button>
+                    <Button id="Pause" onclick="pauseAudio()">
+                        <img src="Imagenes/Pause.png">
+                    </Button>
+
+                    <button class="mover" id="siguiente" onclick="cancionSiguiente()">
+                        <img src="Imagenes/Siguiente.png">
+                    </button>
+                </div>
+            </section>
+        </div>
+    </main>
+    <footer>
+        <button id="windows" style="margin-left: 5px; border-width: 1px;">
+            <img src="Imagenes/Media Center.png" style="height: 30px; width: 30px; margin: auto;">
+        </button>
+    </footer>
+    <script src="main.js"></script>
+</body>
+</html>
